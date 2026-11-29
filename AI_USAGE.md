@@ -19,6 +19,4 @@ A cursor remembers the last position in the list so we can continue from where w
 it avoids skipping or repeating parcels when the list changes between requests
 
 ### 2. Which of your four operations would break the courier app
-if you renamed one field, and who would have to approve that change?
-
 Renaming the type field in recordParcelEvent could break the courier app because it depends on this field to send delivery events the backend API team and the courier app team along with the API owner must approve and coordinate this change
